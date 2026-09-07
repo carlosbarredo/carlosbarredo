@@ -24,10 +24,22 @@ Founder of **[Qinvia](https://www.qinvia.com/)** · Dubai, UAE
 - **Applied AI:** research workflows and human-first software where AI improves
   the process without obscuring evidence or judgment.
 
+## End-to-end operating model
+
+```text
+Research question → data contract → implementation → validation → deployment → monitoring and review
+```
+
+I work across the full cycle. Research is only useful when the assumptions are
+traceable, the software is reliable, the result survives costs, and the live
+system can be monitored and challenged after deployment.
+
 ## Selected quantitative research
 
 | Project | Evidence and purpose |
 |---|---|
+| **[ETF Universe](https://github.com/carlosbarredo/qinvia-etf-universe)** | Bilingual study of ETF exposure, intentional management, survivorship limits, financing assumptions, and performance versus SPY, with reproducible notebooks and frozen evidence. |
+| **[Pairs Trading: TRUMP & MELANIA](https://github.com/carlosbarredo/qinvia-pairs-trading)** | Visual, cost-aware introduction to OLS, Kalman hedge ratios, spread signals, and conflicting cointegration diagnostics using real Binance perpetual-futures data. |
 | **[Factor-Residual Reversion](https://github.com/carlosbarredo/qinvia-crypto-factor-residual-reversion)** | Cost-aware falsification study across 50 liquid OKX perpetual swaps. The pre-cost effect is measurable; the locked cost test is negative, and the full result is published. |
 | **[Relative-Wealth Martin](https://github.com/carlosbarredo/qinvia-relative-wealth-martin)** | Cash-relative path-efficiency metric with a Python implementation, bilingual reports, 1,967-ETF study, and transparent out-of-sample validation. |
 | **[Direction–Breadth Factor](https://github.com/carlosbarredo/qinvia-direction-breadth-factor)** | Experimental signed direction and effective-magnitude-breadth descriptor, with algebraic tests, bilingual research reports, and a DOI-backed release. |
@@ -48,6 +60,11 @@ Founder of **[Qinvia](https://www.qinvia.com/)** · Dubai, UAE
 I prefer bounded questions, explicit data contracts, reproducible code, and
 results that remain useful when the original hypothesis fails. Negative results
 are publishable results when the method and stopping decision are clear.
+
+The public repositories hold code, notebooks, tests, data contracts, and
+derived evidence. Long-form editorial editions live on
+**[Qinvia Research](https://qinvia.com/research)** so GitHub remains a technical,
+inspectable record rather than a second website.
 
 ## Research & speaking
 
