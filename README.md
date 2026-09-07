@@ -41,8 +41,8 @@ system can be monitored and challenged after deployment.
 | **[ETF Universe](https://github.com/carlosbarredo/qinvia-etf-universe)** | Bilingual study of ETF exposure, intentional management, survivorship limits, financing assumptions, and performance versus SPY, with reproducible notebooks and frozen evidence. |
 | **[Pairs Trading: TRUMP & MELANIA](https://github.com/carlosbarredo/qinvia-pairs-trading)** | Visual, cost-aware introduction to OLS, Kalman hedge ratios, spread signals, and conflicting cointegration diagnostics using real Binance perpetual-futures data. |
 | **[Factor-Residual Reversion](https://github.com/carlosbarredo/qinvia-crypto-factor-residual-reversion)** | Cost-aware falsification study across 50 liquid OKX perpetual swaps. The pre-cost effect is measurable; the locked cost test is negative, and the full result is published. |
-| **[Relative-Wealth Martin](https://github.com/carlosbarredo/qinvia-relative-wealth-martin)** | Cash-relative path-efficiency metric with a Python implementation, bilingual reports, 1,967-ETF study, and transparent out-of-sample validation. |
-| **[Direction–Breadth Factor](https://github.com/carlosbarredo/qinvia-direction-breadth-factor)** | Experimental signed direction and effective-magnitude-breadth descriptor, with algebraic tests, bilingual research reports, and a DOI-backed release. |
+| **[Relative-Wealth Martin](https://github.com/carlosbarredo/qinvia-relative-wealth-martin)** | Cash-relative path-efficiency metric with a Python implementation, bilingual notebooks, 1,967-ETF study, and transparent out-of-sample validation. |
+| **[Direction–Breadth Factor](https://github.com/carlosbarredo/qinvia-direction-breadth-factor)** | Experimental signed direction and effective-magnitude-breadth descriptor, with algebraic tests, bilingual research notebooks, and a DOI-backed release. |
 | **[Beyond Sharpe: TRACE & Coherence](https://github.com/carlosbarredo/qinvia-trace-coherence)** | Auditable implementations of experimental path, drawdown, concentration, and direction–breadth diagnostics, with their limitations stated explicitly. |
 
 ## Open-source research infrastructure
