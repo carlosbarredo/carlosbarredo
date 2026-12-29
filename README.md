@@ -39,6 +39,7 @@ system can be monitored and challenged after deployment.
 | Project | Evidence and purpose |
 |---|---|
 | **[ETF Universe](https://github.com/carlosbarredo/qinvia-etf-universe)** | Bilingual study of ETF exposure, intentional management, survivorship limits, financing assumptions, and performance versus SPY, with reproducible notebooks and frozen evidence. |
+| **[Mega IPOs: After the First Close](https://github.com/carlosbarredo/qinvia-mega-ipos)** | Reproducible price pipeline for 16 large IPOs: first-day pop, returns up to 252 sessions, and a market comparison, with coverage gaps shown. Data is downloaded locally, never redistributed. |
 | **[Pairs Trading: TRUMP & MELANIA](https://github.com/carlosbarredo/qinvia-pairs-trading)** | Visual, cost-aware introduction to OLS, Kalman hedge ratios, spread signals, and conflicting cointegration diagnostics using real Binance perpetual-futures data. |
 | **[Factor-Residual Reversion](https://github.com/carlosbarredo/qinvia-crypto-factor-residual-reversion)** | Cost-aware falsification study across 50 liquid OKX perpetual swaps. The pre-cost effect is measurable; the locked cost test is negative, and the full result is published. |
 | **[Relative-Wealth Martin](https://github.com/carlosbarredo/qinvia-relative-wealth-martin)** | Cash-relative path-efficiency metric with a Python implementation, bilingual notebooks, 1,967-ETF study, and transparent out-of-sample validation. |
