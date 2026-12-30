@@ -2,9 +2,9 @@
 
 **Quantitative Researcher & Engineer · End-to-End Quantitative Systems**
 
-I research, build, operate, monitor, and evaluate quantitative systems end to
-end. My work sits at the intersection of **markets, statistics, engineering,
-software, and applied AI**.
+I research, design, and build quantitative software, from hypothesis to
+production. My work sits at the intersection of **markets, statistics,
+engineering, software, and applied AI**.
 
 Founder of **[Qinvia](https://www.qinvia.com/)** · Dubai, UAE
 
@@ -24,7 +24,7 @@ Founder of **[Qinvia](https://www.qinvia.com/)** · Dubai, UAE
 - **Applied AI:** research workflows and human-first software where AI improves
   the process without obscuring evidence or judgment.
 
-## End-to-end operating model
+## End-to-end engineering process
 
 ```text
 Research question → data contract → implementation → validation → deployment → monitoring and review
@@ -85,5 +85,6 @@ to the evidence.
 
 ---
 
-**Qinvia — quantitative research and systems development.**  
+**Qinvia turns quantitative research into custom software for demanding teams:
+research platforms, data pipelines, models and analytics.**  
 [qinvia.com](https://www.qinvia.com/)
