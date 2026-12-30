@@ -85,6 +85,6 @@ to the evidence.
 
 ---
 
-**Qinvia turns quantitative research into custom software for demanding teams:
-research platforms, data pipelines, models and analytics.**  
+**Qinvia combines quantitative research and systems development for demanding
+teams: research platforms, data pipelines, models and analytics.**  
 [qinvia.com](https://www.qinvia.com/)
